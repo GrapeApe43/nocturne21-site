@@ -3534,7 +3534,7 @@ background: linear-gradient(
   background: rgba(10, 6, 8, 0.6) !important;
   backdrop-filter: blur(6px);
 
-  border: 2px solid #EE4757 !important;
+  border: 2px solid #4A1822 !important;
 
   border-radius: 0 0 12px 12px !important;
 
@@ -3568,7 +3568,7 @@ background: linear-gradient(
   margin: 0 !important;
   padding: 0 !important;
   box-sizing: border-box !important;
-  border: 3px solid #EE4757 !important;
+  border: none !important;
 }
 
 .site-banner {
