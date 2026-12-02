@@ -4643,7 +4643,7 @@ body.extras-page .extras-content .polaroid-gallery .polaroid:focus-visible > img
   width: 100% !important;
   max-width: 100% !important;
   min-width: 0 !important;
-  aspect-ratio: 5 / 1;
+  aspect-ratio: 6 / 1;
   height: auto !important;
   background-image: url("../img/logo.png") !important;
   background-position: center center !important;
@@ -4667,7 +4667,7 @@ body.extras-page .extras-content .polaroid-gallery .polaroid:focus-visible > img
   max-width: 100% !important;
   min-width: 0 !important;
   height: auto !important;
-  aspect-ratio: 5 / 1;
+  aspect-ratio: 6 / 1;
   background: #08050c url('../img/logo.png') center / cover no-repeat !important;
   box-sizing: border-box !important;
 }
