@@ -4910,3 +4910,10 @@ body.extras-page.n21-packed-gallery .extras-content .polaroid-gallery:not(.then-
     grid-template-columns: minmax(0, 1fr) !important;
   }
 }
+
+/* Full-bleed site header */
+html,
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+}
