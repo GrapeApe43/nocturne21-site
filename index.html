@@ -375,7 +375,64 @@ body #latest-journal-box.latest-journal-box .latest-journal-label {
 @media (max-width: 1000px) {
   .n21-comic-nav-row .n21-vote-button { right: auto !important; }
 }
-  </style>
+  
+/* Homepage cinematic palette — preserve existing layout and controls. */
+.n21-home-hero, .comic-intro, .n21-discussion-panel,
+body #latest-journal-box.latest-journal-box {
+  background: rgba(16, 10, 19, .75) !important;
+  border: 1px solid rgba(161,176,201,.12) !important;
+  box-shadow: none !important;
+}
+.comic-intro { border-radius: 8px; }
+.n21-home-hero h1, .comic-intro h2,
+.n21-discussion-panel #authorNotes h2,
+.n21-discussion-panel .comments-title,
+body #latest-journal-box.latest-journal-box h2,
+body #latest-journal-box.latest-journal-box h3 {
+  color: #A1B0C9 !important;
+  text-shadow: none !important;
+}
+.n21-home-hero .n21-home-kicker { color: #A1B0C9; }
+.n21-home-hero p, .comic-intro p,
+.comic-intro .n21-about-support p,
+.n21-discussion-panel .comment-prompt,
+body #latest-journal-box.latest-journal-box p { color: #F5F1EF !important; }
+.comic-intro .n21-about-support strong,
+body #latest-journal-box.latest-journal-box .latest-journal-label { color: #D47B88 !important; }
+.comic-intro .n21-about-support, .n21-discussion-divider { border-color: rgba(161,176,201,.2); }
+.n21-reading-controls .n21-jump-trigger,
+.n21-reading-controls #continueReadingBtn.show {
+  background: #211219 !important;
+  border-color: #65505C !important;
+  color: #F5F1EF !important;
+  box-shadow: none !important;
+}
+.n21-reading-controls .n21-jump-trigger:hover,
+.n21-reading-controls #continueReadingBtn.show:hover,
+.n21-reading-controls .n21-jump-trigger:focus-visible,
+.n21-reading-controls #continueReadingBtn.show:focus-visible {
+  border-color: #D47B88 !important;
+  box-shadow: none !important;
+}
+.n21-jump-panel { background: #100A13; border-color: #65505C; color: #F5F1EF; }
+.n21-jump-volume-title { color: #A1B0C9; }
+.n21-jump-volume-link { color: #D47B88; }
+.n21-jump-chapter, .n21-jump-pages a { background: #211219; color: #F5F1EF; }
+.n21-jump-chapter summary { color: #F5F1EF; }
+.n21-jump-pages a:hover, .n21-jump-pages a:focus-visible { background: #59333F; }
+body #latest-journal-box .latest-journal-button,
+.comic-intro .n21-support-link, .jump-comments-wrap .jump-comments-btn {
+  background: #71313F !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+body #latest-journal-box .latest-journal-button:hover,
+body #latest-journal-box .latest-journal-button:focus-visible,
+.comic-intro .n21-support-link:hover, .comic-intro .n21-support-link:focus-visible,
+.jump-comments-wrap .jump-comments-btn:hover, .jump-comments-wrap .jump-comments-btn:focus-visible {
+  background: #91445A !important;
+}
+</style>
   <link rel="stylesheet" href="https://webcomicring.org/js/comicring.css">
 
   <!-- Fonts -->
@@ -815,9 +872,9 @@ body #latest-journal-box.latest-journal-box .latest-journal-label {
 
   commentBox("5725326164361216-proj", {
     defaultBoxId: "nocturne21-page-" + commentPageNum,
-    backgroundColor: "#111827",
-    textColor: "#e8ecf4",
-    subtextColor: "#b8c2d1"
+    backgroundColor: "#100A13",
+    textColor: "#F5F1EF",
+    subtextColor: "#A1B0C9"
   });
 </script>
 
@@ -1097,6 +1154,5 @@ body #latest-journal-box.latest-journal-box .latest-journal-label {
 <!-- iPad viewport experiments removed for clean CSS test. -->
 </body>
 </html>
-
 
 
