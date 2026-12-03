@@ -4911,9 +4911,49 @@ body.extras-page.n21-packed-gallery .extras-content .polaroid-gallery:not(.then-
   }
 }
 
-/* Full-bleed site header */
-html,
-body {
-  margin: 0 !important;
-  padding: 0 !important;
+/* N21 — cinematic scrapbook palette, December 2026 */
+html, body { margin: 0 !important; padding: 0 !important; }
+:root {
+  --n21-cinematic-panel: rgba(16, 10, 19, .75);
+  --n21-heading-lavender: #A1B0C9;
+  --n21-link-teal: #D47B88;
+  --n21-text: #F5F1EF;
+  --n21-text-soft: #F5F1EF;
+}
+.subPage, #authorNotes, .related-blog-box, .latest-blog-box,
+.related-journal-box, .latest-journal-box, .blog-content, .blog-list,
+.entry-comic-link-box, .entry-patreon-panel, .support-page,
+.reads-card, .music-card, .comments-shell {
+  background: var(--n21-cinematic-panel) !important;
+  border-color: rgba(161,176,201,.12) !important;
+  box-shadow: none !important;
+}
+.subPage::before, #authorNotes::before, .related-blog-box::before,
+.latest-blog-box::before, .related-journal-box::before,
+.latest-journal-box::before, .blog-content::before, .blog-list::before,
+.entry-comic-link-box::before, .entry-patreon-panel::before,
+.support-page::before, .reads-card::before, .music-card::before,
+.comments-shell::before { background: none !important; }
+.subPage h1, .subPage h2, .subPage h3, .subPage h4,
+.writePageTitle, .writePageTitle h1, .writePageTitle h2,
+.latest-blog-box h2, .related-blog-box h2,
+.n21-archive-hero h1,
+body .n21-cast-page .n21-cast-wrap > .n21-cast-hero h1,
+body.extras-page main.extras-layout > header.extras-hero h1,
+body.extras-page .extras-layout > .extras-hero h1 {
+  color: #A1B0C9 !important;
+  text-shadow: none !important;
+}
+.subPage p, .subPage li, .blog-post-body, .blog-excerpt,
+.author-notes-text { color: #F5F1EF; }
+.subPage p a, .subPage li a, .blog-post-body p a,
+.blog-excerpt p a, .author-notes-text p a,
+.related-blog-item a, .latest-blog-item a, .blog-readmore,
+.related-journal-button, .latest-blog-readmore {
+  color: #D47B88 !important;
+  text-shadow: none !important;
+}
+.subPage p a:hover, .subPage li a:hover, .blog-post-body p a:hover,
+.blog-excerpt p a:hover, .author-notes-text p a:hover {
+  color: #F0B3BC !important;
 }
