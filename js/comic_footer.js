@@ -153,8 +153,8 @@ if (footerTarget) {
     body .writeFooter {
       display: block !important;
       box-sizing: border-box !important;
-      width: min(1180px, calc(100% - 30px)) !important;
-      max-width: 1180px !important;
+      width: calc(100% - 30px) !important;
+      max-width: none !important;
       margin: 30px auto 24px !important;
       padding: 0 !important;
       background: transparent !important;
