@@ -1,5 +1,5 @@
 body {
-  background-image: url('/img/background.jpg');
+  background-image: url('/img/background-image.png');
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -811,3 +811,29 @@ body {
   .n21journal-entry-body img,
   .n21journal-entry-article > .n21journal-entry-thumb { transition: none; }
 }
+/* Journal — Sea Glass / Mulberry palette */
+.n21journal-panel, .n21journal-sidebar, .n21journal-card,
+.n21journal-entry-article, .n21journal-entry-wrap .comments-shell,
+.n21journal-entry-wrap .entry-comic-link-box, .n21journal-entry-wrap .entry-patreon-panel {
+ background: rgba(16,10,19,.75) !important;
+ border-color: rgba(143,201,185,.18) !important;
+ box-shadow: none !important;
+}
+.n21journal-panel::before, .n21journal-card::before, .n21journal-entry-article::before {background:none !important;}
+.n21journal-sidebar-title, .n21journal-card-title, .n21journal-entry-body h2,
+.n21journal-entry-body h3, .n21journal-entry-wrap .comments-shell .comments-title,
+.n21journal-entry-wrap .entry-comic-link-label, .n21journal-entry-wrap .entry-patreon-kicker {color:#8FC9B9 !important;text-shadow:none !important;}
+.n21journal-card-excerpt, .n21journal-entry-body, .n21journal-entry-body p {color:#F5F1EF;}
+.n21journal-archive-link, .n21journal-readmore, .n21journal-entry-body a,
+.n21journal-entry-wrap .entry-patreon-subtle a {color:#8FC9B9 !important;}
+.n21journal-archive-toggle {background:#583449 !important;color:#F5F1EF !important;border-radius:6px;padding:9px 10px;}
+.n21journal-archive-toggle.open {background:#B56F91 !important;color:#100A13 !important;}
+.n21journal-archive-arrow {color:inherit !important;}
+.n21journal-entry-wrap .n21journal-backlink, .n21journal-entry-wrap .entry-comic-link-button,
+.n21journal-entry-wrap .entry-patreon-button {background:#583449 !important;color:#F5F1EF !important;border:1px solid #B56F91 !important;border-radius:6px;padding:10px 16px;text-decoration:none;}
+.n21journal-card:hover .n21journal-card-title, .n21journal-card:hover .n21journal-readmore,
+.n21journal-archive-link:hover, .n21journal-entry-body a:hover,
+.n21journal-entry-wrap .entry-patreon-subtle a:hover {color:#C07BE2 !important;text-shadow:none !important;}
+.n21journal-archive-toggle:hover, .n21journal-entry-wrap .n21journal-backlink:hover,
+.n21journal-entry-wrap .entry-comic-link-button:hover, .n21journal-entry-wrap .entry-patreon-button:hover {background:#70445e !important;color:#F5F1EF !important;}
+.n21journal-card:hover {border-color:#B56F91 !important;}
