@@ -5006,11 +5006,6 @@ body .back-to-extras a:focus-visible {
 }
 
 
-/* N21 — Translucent black footer */
-body footer {
-    background: rgba(0, 0, 0, .65) !important;
-    background-image: none !important;
-}
 
 
 /* N21 — Support page palette */
