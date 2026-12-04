@@ -4915,8 +4915,8 @@ body.extras-page.n21-packed-gallery .extras-content .polaroid-gallery:not(.then-
 html, body { margin: 0 !important; padding: 0 !important; }
 :root {
   --n21-cinematic-panel: rgba(16, 10, 19, .75);
-  --n21-heading-lavender: #A1B0C9;
-  --n21-link-teal: #D47B88;
+  --n21-heading-lavender: #C8A0B5;
+  --n21-link-teal: #DFCCB7;
   --n21-text: #F5F1EF;
   --n21-text-soft: #F5F1EF;
 }
@@ -4925,7 +4925,7 @@ html, body { margin: 0 !important; padding: 0 !important; }
 .entry-comic-link-box, .entry-patreon-panel, .support-page,
 .reads-card, .music-card, .comments-shell {
   background: var(--n21-cinematic-panel) !important;
-  border-color: rgba(161,176,201,.12) !important;
+  border-color: rgba(200,160,181,.12) !important;
   box-shadow: none !important;
 }
 .subPage::before, #authorNotes::before, .related-blog-box::before,
@@ -4941,7 +4941,7 @@ html, body { margin: 0 !important; padding: 0 !important; }
 body .n21-cast-page .n21-cast-wrap > .n21-cast-hero h1,
 body.extras-page main.extras-layout > header.extras-hero h1,
 body.extras-page .extras-layout > .extras-hero h1 {
-  color: #A1B0C9 !important;
+  color: #C8A0B5 !important;
   text-shadow: none !important;
 }
 .subPage p, .subPage li, .blog-post-body, .blog-excerpt,
@@ -4950,10 +4950,40 @@ body.extras-page .extras-layout > .extras-hero h1 {
 .blog-excerpt p a, .author-notes-text p a,
 .related-blog-item a, .latest-blog-item a, .blog-readmore,
 .related-journal-button, .latest-blog-readmore {
-  color: #D47B88 !important;
+  color: #DFCCB7 !important;
   text-shadow: none !important;
 }
 .subPage p a:hover, .subPage li a:hover, .blog-post-body p a:hover,
 .blog-excerpt p a:hover, .author-notes-text p a:hover {
-  color: #F0B3BC !important;
+  color: #D6A080 !important;
 }
+/* N21 — restored transparent page headers */
+
+.n21-home-hero { background: rgba(7,6,16,.18) !important; border: 1px solid #7870b2 !important; border-radius: 8px !important; box-shadow: none !important; }
+.n21-home-hero h1 { color: #d7caff !important; text-shadow: none !important; }
+.n21-home-hero .n21-home-kicker { color: #bfb1ef !important; }
+.n21-home-hero p { color: #e5e2f3 !important; }
+.n21-home-hero::before { background: none !important; }
+
+.n21-archive-hero-outside { background: rgba(7,6,16,.18) !important; border: 1px solid #7870b2 !important; border-radius: 8px !important; box-shadow: none !important; }
+.n21-archive-hero-outside h1 { color: #d7caff !important; text-shadow: none !important; }
+.n21-archive-hero-outside .n21-archive-kicker { color: #bfb1ef !important; }
+.n21-archive-hero-outside p { color: #e5e2f3 !important; }
+.n21-archive-hero-outside::before { background: none !important; }
+
+body .n21-cast-page .n21-cast-wrap > .n21-cast-hero { background: rgba(7,6,16,.18) !important; border: 1px solid #7870b2 !important; border-radius: 8px !important; box-shadow: none !important; }
+body .n21-cast-page .n21-cast-wrap > .n21-cast-hero h1 { color: #d7caff !important; text-shadow: none !important; }
+body .n21-cast-page .n21-cast-wrap > .n21-cast-hero .n21-cast-hero-kicker { color: #bfb1ef !important; }
+body .n21-cast-page .n21-cast-wrap > .n21-cast-hero p { color: #e5e2f3 !important; }
+body .n21-cast-page .n21-cast-wrap > .n21-cast-hero::before { background: none !important; }
+
+body.extras-page main.extras-layout > .extras-hero { background: rgba(7,6,16,.18) !important; border: 1px solid #7870b2 !important; border-radius: 8px !important; box-shadow: none !important; }
+body.extras-page main.extras-layout > .extras-hero h1 { color: #d7caff !important; text-shadow: none !important; }
+body.extras-page main.extras-layout > .extras-hero .extras-kicker { color: #bfb1ef !important; }
+body.extras-page main.extras-layout > .extras-hero p { color: #e5e2f3 !important; }
+body.extras-page main.extras-layout > .extras-hero::before { background: none !important; }
+
+/* Text links only; retain button and artwork styling. */
+:root { --n21-heading-mauve: #C8A0B5; --n21-link-cream: #DFCCB7; --n21-link-hover: #D6A080; }
+.subPage p a:hover, .subPage li a:hover, .related-blog-item a:hover, .latest-blog-item a:hover, .blog-readmore:hover, .related-journal-button:hover, .latest-blog-readmore:hover, #reads a:hover { color: var(--n21-link-hover) !important; }
+#reads a { color: var(--n21-link-cream) !important; }
