@@ -222,9 +222,9 @@ function renderCommentBoxForPage() {
   if (typeof commentBox === "function") {
     commentBox("5725326164361216-proj", {
       defaultBoxId: "nocturne21-page-" + pg,
-      backgroundColor: "#111827",
-      textColor: "#e8ecf4",
-      subtextColor: "#b8c2d1"
+      backgroundColor: "#100A13",
+      textColor: "#F5F1EF",
+      subtextColor: "#8FC9B9"
     });
   }
 }
