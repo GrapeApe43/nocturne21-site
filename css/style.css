@@ -4915,7 +4915,7 @@ body.extras-page.n21-packed-gallery .extras-content .polaroid-gallery:not(.then-
 html, body { margin: 0 !important; padding: 0 !important; }
 :root {
   --n21-cinematic-panel: rgba(16, 10, 19, .75);
-  --n21-heading-lavender: #C3BAD5;
+  --n21-heading-lavender: #C99196;
   --n21-link-teal: #8FC9B9;
   --n21-text: #F5F1EF;
   --n21-text-soft: #F5F1EF;
@@ -4941,7 +4941,7 @@ html, body { margin: 0 !important; padding: 0 !important; }
 body .n21-cast-page .n21-cast-wrap > .n21-cast-hero h1,
 body.extras-page main.extras-layout > header.extras-hero h1,
 body.extras-page .extras-layout > .extras-hero h1 {
-  color: #C3BAD5 !important;
+  color: #C99196 !important;
   text-shadow: none !important;
 }
 .subPage p, .subPage li, .blog-post-body, .blog-excerpt,
@@ -4984,6 +4984,6 @@ body.extras-page main.extras-layout > .extras-hero p { color: #e5e2f3 !important
 body.extras-page main.extras-layout > .extras-hero::before { background: none !important; }
 
 /* Text links only; retain button and artwork styling. */
-:root { --n21-secondary-heading: #C3BAD5; --n21-text-link: #8FC9B9; --n21-link-hover: #C8798D; }
+:root { --n21-secondary-heading: #C99196; --n21-text-link: #8FC9B9; --n21-link-hover: #C8798D; }
 .subPage p a:hover, .subPage li a:hover, .related-blog-item a:hover, .latest-blog-item a:hover, .blog-readmore:hover, .related-journal-button:hover, .latest-blog-readmore:hover, #reads a:hover { color: var(--n21-link-hover) !important; }
 #reads a { color: var(--n21-text-link) !important; }
