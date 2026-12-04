@@ -5005,6 +5005,14 @@ body .back-to-extras a:focus-visible {
     text-decoration: none !important;
 }
 
+
+/* N21 — Translucent black footer */
+body footer {
+    background: rgba(0, 0, 0, .65) !important;
+    background-image: none !important;
+}
+
+
 /* N21 — Support page palette */
 body #n21-support-content.subPage {
     background: rgba(16, 10, 19, .75) !important;
