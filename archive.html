@@ -216,6 +216,25 @@
 .n21-archive-hero-outside .n21-archive-kicker { color: #bfb1ef !important; }
 .n21-archive-hero-outside p { color: #e5e2f3 !important; }
 .n21-archive-hero-outside::before { background: none !important; }
+
+/* Archive page entries: neutral text and full-row hover/focus. */
+#archive-main .archiveTable { border-spacing: 0; }
+#archive-main .archiveRow > td { transition: background-color .18s ease; }
+#archive-main .archiveRow > td:first-child { border-radius: 7px 0 0 7px; }
+#archive-main .archiveRow > td:last-child { border-radius: 0 7px 7px 0; }
+#archive-main .archiveRow .archiveCellTitle a {
+  color: #F5F1EF !important;
+  font-weight: 600;
+  text-decoration: none !important;
+  text-shadow: none !important;
+}
+#archive-main .archiveRow:focus-within > td { background-color: rgba(181,160,214,.13); }
+#archive-main .archiveRow:focus-within .archiveCellTitle a { color: #C07BE2 !important; }
+@media (hover: hover) {
+  #archive-main .archiveRow:hover > td { background-color: rgba(181,160,214,.13); }
+  #archive-main .archiveRow:hover .archiveCellTitle a { color: #C07BE2 !important; }
+}
+#archive-main .archiveRow:has(.archiveCellTitle a[href]) { cursor: pointer; }
 </style></head>
 <body align="center" background="img/lily.png">
 <div class="floating-share" id="shareBar">
@@ -329,4 +348,16 @@
  }
  if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});
 })();
-</script></body></html>
+</script>
+<script>
+// Delegate row clicks to the existing page link; preserve native link behavior.
+document.getElementById('archive-main')?.addEventListener('click', function(event) {
+  if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  if (event.target.closest('a, button, input, select, textarea, label')) return;
+  if (window.getSelection()?.toString()) return;
+  const row = event.target.closest('.archiveRow');
+  const link = row?.querySelector('.archiveCellTitle a[href]');
+  if (link) link.click();
+});
+</script>
+</body></html>
