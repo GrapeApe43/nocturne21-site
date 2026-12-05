@@ -155,8 +155,8 @@ if (footerTarget) {
       box-sizing: border-box !important;
       width: calc(100% - 30px) !important;
       max-width: none !important;
-      margin: 30px auto 24px !important;
-      padding: 0 !important;
+      margin: 30px auto 0 !important;
+      padding: 0 0 15px !important;
       background: transparent !important;
       border: 0 !important;
       box-shadow: none !important;
