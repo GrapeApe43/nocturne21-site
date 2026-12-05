@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nocturne 21 | Shop</title>
+  <meta name="description" content="Books and merchandise from Nocturne 21, the sci-fi drama webcomic by April Ferrero.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://db.onlinewebfonts.com/c/06747210b92d5da2086c0a4c811f437f?family=Lacquer+Regular">
+  <style>
+    .n21-shop {
+      width: min(1180px, calc(100% - 30px));
+      margin: 20px auto 44px;
+      color: #eee8f6;
+    }
+    .n21-shop [hidden] { display: none; }
+    .n21-shop .shop-hero {
+      padding: clamp(24px, 5vw, 44px) 18px;
+      border: 1px solid #7870b2;
+      border-radius: 8px;
+      background: rgba(7, 6, 16, .26);
+      text-align: center;
+    }
+    .n21-shop .shop-hero h1 {
+      position: static;
+      transform: none;
+      float: none;
+      margin: 0 0 10px;
+      color: #d7caff;
+      font: 400 clamp(2rem, 5vw, 3rem)/1.15 "Lacquer Regular", cursive;
+      text-shadow: none;
+    }
+    .n21-shop p { margin: 0; color: #eee8f6; line-height: 1.55; }
+    .n21-shop .shop-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .n21-shop .shop-card {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid #50415f;
+      border-radius: 14px;
+      background: #211a29;
+    }
+    .n21-shop .shop-card-featured { grid-column: 1 / -1; }
+    .n21-shop .shop-photo {
+      display: block;
+      width: 100%;
+      max-height: 330px;
+      aspect-ratio: 4 / 3;
+      object-fit: contain;
+      background: #15101d;
+    }
+    .n21-shop .shop-details {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 9px;
+      padding: clamp(16px, 3vw, 25px);
+      overflow-wrap: anywhere;
+    }
+    .n21-shop .shop-category, .n21-shop .shop-status { color: #d7caff; }
+    .n21-shop .shop-details h2 {
+      margin: 0;
+      color: #eee5ff;
+      font: 400 clamp(1.25rem, 2.5vw, 1.65rem)/1.2 "Lacquer Regular", cursive;
+      text-align: left;
+    }
+    .n21-shop .shop-order { margin-top: auto; padding-top: 8px; }
+    .n21-shop .shop-price { margin-bottom: 8px; font-weight: bold; }
+    .n21-shop .shop-buy {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 15px;
+      border-radius: 8px;
+      background: #d7caff;
+      color: #241a36;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .n21-shop .shop-buy:hover { background: #eee5ff; }
+    .n21-shop a:focus-visible { outline: 2px solid #eee5ff; outline-offset: 4px; }
+    .n21-shop .shop-updates { margin-top: 20px; text-align: center; }
+    .n21-shop .shop-updates a { color: #ded1ff; text-decoration: underline; }
+    @media (min-width: 700px) {
+      .n21-shop .shop-card-featured:has(.shop-photo) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="writeHeader"></div>
+  <main class="n21-shop" id="n21-shop">
+    <header class="shop-hero">
+      <h1>Shop</h1>
+      <p id="shop-intro">The Nocturne 21 shop is coming soon.</p>
+    </header>
+    <div class="shop-grid" id="shop-products"></div>
+    <p class="shop-updates">Follow the <a href="journal.html">Nocturne 21 journal</a> for shop and Volume One updates.</p>
+  </main>
+  <div class="writeFooter"></div>
+  <script src="js/comic_header.js" defer></script>
+  <script src="js/comic_footer.js" defer></script>
+  <script src="js/chrome-ipad-viewport-rescue.js" defer></script>
+
+  <script>
+    (() => {
+      // SHOP SETUP
+      // Edit this list when merch is ready. Each entry uses one of these statuses:
+      // "preview", "available", "sold-out", or "hidden".
+      // For an available listing, add a display price (e.g. "$12.00") and the
+      // full HTTPS link from your checkout provider. Manage stock there.
+      // For a photo, upload the file to img/shop/ and enter its path and alt text.
+      const products = [
+        {
+          name: "Nocturne 21 · Volume One",
+          category: "Books",
+          description: "Robot Boy, the first volume of Nocturne 21.",
+          featured: true,
+          status: "preview",
+          photo: "",
+          photoAlt: "",
+          price: "",
+          checkout: ""
+        },
+        {
+          name: "Kai Coffee Pin",
+          category: "Enamel pins",
+          description: "A tiny Kai with his coffee.",
+          status: "preview",
+          photo: "",
+          photoAlt: "",
+          price: "",
+          checkout: ""
+        },
+        {
+          name: "Lo-fi Kai Mug",
+          category: "Drinkware",
+          description: "A mug inspired by the lo-fi Kai illustration.",
+          status: "preview",
+          photo: "",
+          photoAlt: "",
+          price: "",
+          checkout: ""
+        }
+      ];
+
+      function element(tag, className, content = "") {
+        const node = document.createElement(tag);
+        node.className = className;
+        node.textContent = content;
+        return node;
+      }
+
+      function checkoutUrl(product) {
+        if (product.status !== "available" || !product.price.trim()) return "";
+        try {
+          const url = new URL(product.checkout);
+          return url.protocol === "https:" && !url.username && !url.password ? url.href : "";
+        } catch {
+          return "";
+        }
+      }
+
+      const catalog = document.querySelector("#shop-products");
+      const visible = products.filter(product => product.status !== "hidden");
+      visible.sort((first, second) => Number(Boolean(second.featured)) - Number(Boolean(first.featured)));
+      let hasAvailable = false;
+
+      for (const product of visible) {
+        const url = checkoutUrl(product);
+        hasAvailable ||= Boolean(url);
+
+        const card = element("article", product.featured ? "shop-card shop-card-featured" : "shop-card");
+        if (product.photo) {
+          const photo = element("img", "shop-photo");
+          photo.alt = product.photoAlt || product.name;
+          photo.addEventListener("error", () => photo.remove(), { once: true });
+          photo.src = product.photo;
+          card.append(photo);
+        }
+
+        const details = element("div", "shop-details");
+        details.append(
+          element("p", "shop-category", product.category),
+          element("h2", "", product.name),
+          element("p", "shop-description", product.description)
+        );
+
+        const order = element("div", "shop-order");
+        if (url) {
+          const link = element("a", "shop-buy", "Buy now");
+          link.href = url;
+          link.setAttribute("aria-label", "Buy " + product.name);
+          order.append(element("p", "shop-price", product.price), link);
+        } else {
+          const status = product.status === "sold-out" ? "Sold out" : "In development";
+          order.append(element("p", "shop-status", status));
+        }
+
+        details.append(order);
+        card.append(details);
+        catalog.append(card);
+      }
+
+      catalog.hidden = visible.length === 0;
+      if (hasAvailable) {
+        document.querySelector("#shop-intro").textContent = "Books and merchandise from Nocturne 21.";
+      } else if (visible.some(product => product.status === "sold-out")) {
+        document.querySelector("#shop-intro").textContent = "Check the journal for restocks and new releases.";
+      }
+    })();
+  </script>
+</body>
+</html>
