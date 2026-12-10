@@ -1,6 +1,32 @@
 
 const N21_JOURNAL_POSTS = [
 
+    {
+    id: "new-banner",
+    title: "New Banner and Site look!",
+    date: "2026-12-19",
+    thumbnail: "img/logo.png",
+    excerpt: "New banner and site look",
+    content: `
+
+<p>Nothing huge going on, but Nocturne 21 official site has a new look! I spent months working on the structure of the site, but I didn't have any idea of what I wanted to do with the background & banner images, as well as the color scheme. Originally I decided to put it on the back burner until I came up with an idea, so I could start up pages again. Then I immediately had an idea lol. Hope you enjoy the new look!</p>
+      <img
+        src="img/logo.png"
+        alt="Capturing the vibes of Kai and his daily life"
+        style="display:block; max-width:100%; height:auto; margin:24px auto;"
+        loading="lazy"
+      >
+
+<p>And don't worry, I've been making progress on the pages and finally getting back into the groove of inking. Now that the site is basically done (with the exception of all the little glitches and minor tweaks I still gotta do) I can really get the ball rolling.</p>
+
+<p>Thanks everyone for your patience!</p>
+
+<p> Grape</p>
+
+ `,
+    tags: ["site", "banner art", "nocturne 21", "comic", "graphic novel"]
+},
+
   {
     id: "anniversary-23",
     title: "HAPPY 23RD ANNIVERSARY, NOCTURNE 21!",
@@ -96,6 +122,8 @@ const N21_JOURNAL_POSTS = [
     tags: ["art", "process", "nocturne 21", "comic", "graphic novel"]
   }
 
+
+  
 ];
 
 // Add new journal entries inside the array above.
