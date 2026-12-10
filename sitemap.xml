@@ -4,22 +4,43 @@
     <loc>https://nocturne21.com/</loc>
   </url>
   <url>
-    <loc>https://nocturne21.com/archive.html</loc>
+    <loc>https://nocturne21.com/archive</loc>
   </url>
   <url>
-    <loc>https://nocturne21.com/about.html</loc>
+    <loc>https://nocturne21.com/about</loc>
   </url>
   <url>
-    <loc>https://nocturne21.com/cast.html</loc>
+    <loc>https://nocturne21.com/cast</loc>
   </url>
   <url>
-    <loc>https://nocturne21.com/extras.html</loc>
+    <loc>https://nocturne21.com/extras</loc>
   </url>
   <url>
-    <loc>https://nocturne21.com/support.html</loc>
+    <loc>https://nocturne21.com/support</loc>
   </url>
   <url>
-    <loc>https://nocturne21.com/journal.html</loc>
+    <loc>https://nocturne21.com/n21-journal</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/gallery</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/gallery-concept</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/gallery-illustrations</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/gallery-specials</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/fanart</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/crossovers</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/memes</loc>
   </url>
   <url>
     <loc>https://nocturne21.com/?pg=1</loc>
@@ -638,5 +659,17 @@
   </url>
   <url>
     <loc>https://nocturne21.com/?pg=206</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/n21-entry-page?id=new-banner</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/n21-entry-page?id=anniversary-23</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/n21-entry-page?id=busy-bee</loc>
+  </url>
+  <url>
+    <loc>https://nocturne21.com/n21-entry-page?id=website-upgrade</loc>
   </url>
 </urlset>
