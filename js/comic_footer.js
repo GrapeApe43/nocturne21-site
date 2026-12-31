@@ -131,6 +131,12 @@ if (footerTarget) {
 
     </div>
 
+    <div id='webcomicquest'>
+<script type="text/javascript" src="https://webcomic.quest/onionring-variables.js"></script>
+<script type="text/javascript" src="https://webcomic.quest/onionring-widget.js"></script> </div>
+
+
+
     <!-- Existing Webcomic Ring moves here -->
 
     <div class="footer-webring-slot"></div>
