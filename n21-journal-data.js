@@ -19,7 +19,7 @@ const N21_JOURNAL_POSTS = [
         loading="lazy"
       >
     `,
-    tags: ["comic", "update", "chapter 6" "title" "teaser"],
+tags: ["comic", "update", "chapter 6", "title", "teaser"],
     featured: true
   },
     
