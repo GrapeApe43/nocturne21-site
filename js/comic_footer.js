@@ -136,12 +136,15 @@ if (footerTarget) {
 
     <div class="footer-webring-slot"></div>
 
-<div> 
-                   <p>
-    <a href="https://ftlfw.net/links/webring.html"><b>The Alt-Webcomics Webring</b></a><br />
+<div class="alt-webring">
+  <p>
+    <a class="alt-webring-title" href="https://ftlfw.net/links/webring.html">
+      <b>The Alt-Webcomics Webring</b>
+    </a><br />
     <a href="https://ftlfw.net/links/webring?action=previous">🡠 previous</a>
     <a href="https://ftlfw.net/links/webring?action=random">random</a>
-    <a href="https://ftlfw.net/links/webring?action=next">next 🡢</a></p>
+    <a href="https://ftlfw.net/links/webring?action=next">next 🡢</a>
+  </p>
 </div>
 
   </footer>
