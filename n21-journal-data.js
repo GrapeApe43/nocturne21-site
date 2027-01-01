@@ -1,6 +1,28 @@
 
 const N21_JOURNAL_POSTS = [
 
+  {
+    id: "new-year",
+    title: "HAPPY NEW YEAR!",
+    date: "2027-01-01",
+    thumbnail: "img/chapter-06-title.jpg",
+    excerpt: "New Year and a new Chapter Six Teaser!",
+    content: `
+<p>Happy New Year, everyone! Hope 2027 brings great things for you all, cuz 2026 was kind of a shit fest. If it 2026 was good for you, then awesome and I hope you have another great one!</p>
+
+<p>Didn't have much time to do anything New Years specific so I thought instead I'd release the new chapter title. With 2027 comes Chapter 6, which is gonna be a real trip, much darker than the previous chapters. While I don't have a release date yet, I'm toiling away on it during all my free time. With the holidays finally passing, I should have more time to work on it and dammit I can't wait to have it done so I can show you all.</p>
+<p>So buckle up and get ready for Nocturne 21 Chapter 6: Into the Dark...</p>
+      <img
+        src="img/chapter-06-title.jpg"
+        alt="Chapter Six Teaser and Title"
+        style="display:block; max-width:100%; height:auto; margin:24px auto;"
+        loading="lazy"
+      >
+    `,
+    tags: ["comic", "update", "chapter 6" "title" "teaser"],
+    featured: true
+  },
+    
     {
     id: "new-banner",
     title: "New Banner and Site look!",
