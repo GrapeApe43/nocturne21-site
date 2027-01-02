@@ -113,9 +113,10 @@ if (footerTarget) {
 
     <div class="footer-lower">
 
-      <p class="footer-copyright">
-      ©️ 2027 April Ferrero
-      </p>
+<p class="footer-copyright">
+  Nocturne 21 &copy; 2003&ndash;2027 April Ferrero.
+  All rights reserved.
+</p>
 
       <p class="footer-powered">
         Powered by
