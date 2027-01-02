@@ -204,15 +204,41 @@ if (footerTarget) {
       </div>
 
 
-      <!-- IndieNodes -->
+<!-- IndieNodes -->
 
-      <div class="footer-ring-card footer-ring-indienodes">
+<div class="footer-ring-card footer-ring-indienodes">
 
-        <indienode-widget
-          site-id="comic-grape-ape">
-        </indienode-widget>
+  <a class="footer-ring-badge"
+     href="https://app.indienodes.us/go/random"
+     target="_blank"
+     rel="noopener noreferrer">
 
-      </div>
+    <img src="https://app.indienodes.us/badges/classic.svg"
+         width="88"
+         height="31"
+         alt="Member of IndieNodes">
+
+  </a>
+
+  <div class="footer-ring-controls">
+
+    <a id="indienodes-prev" aria-disabled="true">
+      ← Prev
+    </a>
+
+    <a href="https://app.indienodes.us/go/random"
+       target="_blank"
+       rel="noopener noreferrer">
+      Random
+    </a>
+
+    <a id="indienodes-next" aria-disabled="true">
+      Next →
+    </a>
+
+  </div>
+
+</div>
 
 
       <!-- Additional webrings go here -->
@@ -649,18 +675,75 @@ if (footerTarget) {
     }
 
 
-    /* ======================================
-       INDIENODES
-       Official widget customization
-       ====================================== */
+  /* ========================================
+     INDIE NODES — CUSTOM NAVIGATION
+     ======================================== */
 
-    body .site-footer indienode-widget {
-      display: block;
-      max-width: 100%;
+  async function n21LoadIndieNodes() {
 
-      --indienode-accent: #C07BE2;
-      --indienode-font-family: "Open Sans", sans-serif;
+    const prevLink = document.getElementById("indienodes-prev");
+    const nextLink = document.getElementById("indienodes-next");
+
+    if (!prevLink || !nextLink) return;
+
+    try {
+
+      const response = await fetch(
+        "https://ring.indienodes.us/ring.json",
+        { credentials: "omit" }
+      );
+
+      if (!response.ok) {
+        throw new Error("Unable to load IndieNodes");
+      }
+
+      const data = await response.json();
+      const siteId = "comic-grape-ape";
+
+      function validURL(url) {
+        try {
+          return new URL(url).protocol === "https:";
+        } catch {
+          return false;
+        }
+      }
+
+      const members = data.entries.filter(member =>
+        !member._placeholder &&
+        validURL(member.source_url) &&
+        (!member.explicit || member.id === siteId)
+      );
+
+      const index = members.findIndex(
+        member => member.id === siteId
+      );
+
+      if (index === -1 || members.length < 2) return;
+
+      const previous =
+        members[(index - 1 + members.length) % members.length];
+
+      const next =
+        members[(index + 1) % members.length];
+
+      prevLink.href = previous.source_url;
+      nextLink.href = next.source_url;
+
+      prevLink.removeAttribute("aria-disabled");
+      nextLink.removeAttribute("aria-disabled");
+
+      prevLink.title = previous.creator;
+      nextLink.title = next.creator;
+
+    } catch (error) {
+
+      console.warn("IndieNodes navigation:", error);
+
     }
+
+  }
+
+  n21LoadIndieNodes();
 
 
     /* ======================================
