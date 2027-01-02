@@ -157,6 +157,9 @@ if (footerTarget) {
     </div>
 </div>
 
+<script type="module" src="https://app.indienodes.us/embed.v1.js"></script>
+<indienode-widget site-id="comic-grape-ape"></indienode-widget>
+
   </footer>
 
   `;
