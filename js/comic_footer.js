@@ -1,4 +1,3 @@
-
 /* ========================================
    NOCTURNE 21 — SHARED FOOTER
    ======================================== */
@@ -132,33 +131,94 @@ if (footerTarget) {
     </div>
 
 
+    <!-- ==================================
+         WEBRINGS
+         ================================== -->
 
-    <!-- Existing Webcomic Ring moves here -->
+    <div class="footer-webring-row"
+         aria-label="Webrings">
 
-    <div class="footer-webring-slot"></div>
+      <!-- WEB/COMIC/RING -->
 
-<div class="alt-webring">
-  <p>
-    <a class="alt-webring-title" href="https://ftlfw.net/links/webring.html">
-      <b>The Alt-Webcomics Webring</b>
-    </a><br />
-    <a href="https://ftlfw.net/links/webring?action=previous">🡠 previous</a>
-    <a href="https://ftlfw.net/links/webring?action=random">random</a>
-    <a href="https://ftlfw.net/links/webring?action=next">next 🡢</a>
-  </p>
-</div>
+      <div class="footer-ring-card footer-webring-slot"></div>
 
-<div id="oc-webring-widget">
-    <div id="oc-webring-title"><a href="https://tofutush.github.io/oc-webring">OC Webring</a></div>
-    <div id="oc-webring-controls">
-        <a href="https://tofutush.github.io/oc-webring/prev/?site=Nocturne 21">Previous</a>
-        <a href="https://tofutush.github.io/oc-webring/rand/?site=Nocturne 21">Random</a>
-        <a href="https://tofutush.github.io/oc-webring/next/?site=Nocturne 21">Next</a>
+
+      <!-- Alt-Webcomics Webring -->
+
+      <div class="footer-ring-card alt-webring">
+
+        <a class="footer-ring-title alt-webring-title"
+           href="https://ftlfw.net/links/webring.html">
+          The Alt-Webcomics Webring
+        </a>
+
+        <div class="footer-ring-controls">
+
+          <a href="https://ftlfw.net/links/webring?action=previous">
+            ← Prev
+          </a>
+
+          <a href="https://ftlfw.net/links/webring?action=random">
+            Random
+          </a>
+
+          <a href="https://ftlfw.net/links/webring?action=next">
+            Next →
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- OC Webring -->
+
+      <div class="footer-ring-card" id="oc-webring-widget">
+
+        <div id="oc-webring-title"
+             class="footer-ring-title">
+
+          <a href="https://tofutush.github.io/oc-webring">
+            OC Webring
+          </a>
+
+        </div>
+
+        <div id="oc-webring-controls"
+             class="footer-ring-controls">
+
+          <a href="https://tofutush.github.io/oc-webring/prev/?site=Nocturne%2021">
+            ← Prev
+          </a>
+
+          <a href="https://tofutush.github.io/oc-webring/rand/?site=Nocturne%2021">
+            Random
+          </a>
+
+          <a href="https://tofutush.github.io/oc-webring/next/?site=Nocturne%2021">
+            Next →
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- IndieNodes -->
+
+      <div class="footer-ring-card footer-ring-indienodes">
+
+        <indienode-widget
+          site-id="comic-grape-ape">
+        </indienode-widget>
+
+      </div>
+
+
+      <!-- Additional webrings go here -->
+
+
     </div>
-</div>
-
-<script type="module" src="https://app.indienodes.us/embed.v1.js"></script>
-<indienode-widget site-id="comic-grape-ape"></indienode-widget>
 
   </footer>
 
@@ -210,8 +270,8 @@ if (footerTarget) {
 
       border: 1px solid rgba(195, 186, 213, .12) !important;
       border-radius: 18px !important;
-
       box-shadow: none !important;
+
       text-align: center !important;
       color: #F5F1EF !important;
       overflow: hidden;
@@ -255,7 +315,6 @@ if (footerTarget) {
 
       gap: 17px !important;
       width: auto !important;
-
       margin: 0 auto !important;
       padding: 0 !important;
     }
@@ -380,25 +439,177 @@ if (footerTarget) {
     }
 
 
-    /* Webcomic Ring */
+    /* ======================================
+       WEBRINGS — HORIZONTAL LAYOUT
+       ====================================== */
 
-    body .site-footer .footer-webring-slot {
-      width: 100%;
-      margin: 18px auto 0;
-      padding-top: 16px;
+    body .site-footer .footer-webring-row {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      justify-content: center !important;
+      align-items: stretch !important;
+
+      gap: 12px !important;
+
+      width: 100% !important;
+      margin: 18px auto 0 !important;
+      padding: 16px 0 0 !important;
+
       border-top: 1px solid rgba(195, 186, 213, .12);
-      text-align: center;
+      box-sizing: border-box;
     }
 
-    body .site-footer .footer-webring-slot:empty {
-      display: none;
+
+    /* Individual webring containers */
+
+    body .site-footer .footer-webring-row > .footer-ring-card {
+      display: flex !important;
+      flex: 1 1 240px !important;
+      flex-direction: column !important;
+      justify-content: center !important;
+      align-items: center !important;
+
+      gap: 10px !important;
+
+      box-sizing: border-box !important;
+      width: auto !important;
+      min-width: 0 !important;
+      max-width: min(100%, 280px) !important;
+      min-height: 108px;
+
+      margin: 0 !important;
+      padding: 10px 12px !important;
+
+      background: rgba(26, 20, 34, .62) !important;
+      border: 1px solid rgba(192, 123, 226, .34) !important;
+      border-radius: 11px !important;
+      box-shadow: none !important;
+
+      color: #C3BAD5 !important;
+      font-family: "Open Sans", sans-serif !important;
+      font-size: .75rem !important;
+      line-height: 1.4 !important;
+      text-align: center !important;
+
+      float: none !important;
+      position: static !important;
+
+      transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
     }
+
+    body .site-footer .footer-webring-row > .footer-ring-card:hover,
+    body .site-footer .footer-webring-row > .footer-ring-card:focus-within {
+      border-color: rgba(192, 123, 226, .78) !important;
+      box-shadow: 0 0 12px rgba(192, 123, 226, .13) !important;
+    }
+
+    body .site-footer .footer-webring-row > .footer-webring-slot:empty {
+      display: none !important;
+    }
+
+
+    /* Webring links */
+
+    body .site-footer .footer-ring-card a {
+      color: #FF8C9A !important;
+      text-decoration: none !important;
+      transition: color .2s ease;
+    }
+
+    body .site-footer .footer-ring-card a:hover,
+    body .site-footer .footer-ring-card a:focus-visible {
+      color: #C07BE2 !important;
+    }
+
+    body .site-footer .footer-ring-card a:focus-visible {
+      outline: 2px solid #C07BE2;
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+
+    /* Webring titles */
+
+    body .site-footer .footer-ring-card .footer-ring-title,
+    body .site-footer .footer-ring-card .footer-ring-title a {
+      font-size: .78rem !important;
+      font-weight: 700 !important;
+      color: #C3BAD5 !important;
+      line-height: 1.4 !important;
+
+      margin: 0 !important;
+      padding: 0 !important;
+
+      background: transparent !important;
+      border: 0 !important;
+      text-transform: none !important;
+    }
+
+    body .site-footer .footer-ring-card .footer-ring-title:hover,
+    body .site-footer .footer-ring-card .footer-ring-title a:hover {
+      color: #C07BE2 !important;
+    }
+
+
+    /* Previous / Random / Next controls */
+
+    body .site-footer .footer-ring-card .footer-ring-controls {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      justify-content: center !important;
+      align-items: center !important;
+
+      gap: 4px !important;
+      width: 100% !important;
+
+      padding: 0 !important;
+      margin: 0 !important;
+
+      background: transparent !important;
+      border: 0 !important;
+    }
+
+    body .site-footer .footer-ring-controls a {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+
+      min-height: 30px;
+      padding: 3px 6px !important;
+      margin: 0 !important;
+
+      background: rgba(0, 0, 0, .28) !important;
+      border: 1px solid rgba(195, 186, 213, .16) !important;
+      border-radius: 5px !important;
+
+      font-size: .73rem !important;
+      white-space: nowrap;
+
+      box-sizing: border-box;
+      box-shadow: none !important;
+    }
+
+    body .site-footer .footer-ring-controls a:hover,
+    body .site-footer .footer-ring-controls a:focus-visible {
+      background: rgba(192, 123, 226, .11) !important;
+      border-color: rgba(192, 123, 226, .5) !important;
+    }
+
+
+    /* ======================================
+       WEB/COMIC/RING
+       Preserve original imagery
+       ====================================== */
 
     body .site-footer #webcomicwebring {
       position: static !important;
       display: block !important;
 
       width: 100% !important;
+      max-width: 100% !important;
+
       margin: 0 auto !important;
       padding: 0 !important;
 
@@ -407,20 +618,54 @@ if (footerTarget) {
       box-shadow: none !important;
 
       text-align: center !important;
+      font-size: .75rem !important;
       float: none !important;
     }
 
-    body .site-footer #webcomicwebring a {
-      color: #FF8C9A !important;
-      text-decoration: none !important;
+    body .site-footer #webcomicwebring table {
+      width: 100% !important;
+      max-width: 100% !important;
+
+      margin: 0 auto !important;
+
+      background: transparent !important;
+      border: 0 !important;
+      box-shadow: none !important;
     }
 
-    body .site-footer #webcomicwebring a:hover {
-      color: #C07BE2 !important;
+    body .site-footer #webcomicwebring td {
+      padding: 2px !important;
+      background: transparent !important;
+      border: 0 !important;
+    }
+
+    body .site-footer #webcomicwebring img {
+      max-width: 100% !important;
+      height: auto !important;
+      object-fit: contain;
+
+      border: 0 !important;
+      box-shadow: none !important;
     }
 
 
-    /* Mobile */
+    /* ======================================
+       INDIENODES
+       Official widget customization
+       ====================================== */
+
+    body .site-footer indienode-widget {
+      display: block;
+      max-width: 100%;
+
+      --indienode-accent: #C07BE2;
+      --indienode-font-family: "Open Sans", sans-serif;
+    }
+
+
+    /* ======================================
+       MOBILE
+       ====================================== */
 
     @media (max-width: 600px) {
 
@@ -443,6 +688,17 @@ if (footerTarget) {
         font-size: .69rem !important;
       }
 
+      body .site-footer .footer-webring-row {
+        gap: 8px !important;
+      }
+
+      body .site-footer .footer-webring-row > .footer-ring-card {
+        flex-basis: 225px !important;
+        max-width: min(100%, 280px) !important;
+        min-height: 90px;
+        padding: 10px !important;
+      }
+
     }
 
 
@@ -450,7 +706,9 @@ if (footerTarget) {
 
     @media (prefers-reduced-motion: reduce) {
 
-      body .site-footer .footer-socialicons a {
+      body .site-footer .footer-socialicons a,
+      body .site-footer .footer-ring-card,
+      body .site-footer .footer-ring-card a {
         transition: none !important;
       }
 
@@ -463,6 +721,24 @@ if (footerTarget) {
   `;
 
   document.head.appendChild(footerStyle);
+
+
+  /* ========================================
+     LOAD INDIENODES WIDGET
+     ======================================== */
+
+  const indieNodesSrc = "https://app.indienodes.us/embed.v1.js";
+
+  if (!document.querySelector('script[src="' + indieNodesSrc + '"]')) {
+
+    const indieNodesScript = document.createElement("script");
+
+    indieNodesScript.type = "module";
+    indieNodesScript.src = indieNodesSrc;
+
+    document.head.appendChild(indieNodesScript);
+
+  }
 
 
   /* ========================================
