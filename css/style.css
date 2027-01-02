@@ -5077,6 +5077,47 @@ body .site-footer .alt-webring a:hover {
     color: #C07BE2 !important;
 }
 
+/* IndieNodes custom badge */
+
+body .site-footer .footer-ring-indienodes {
+  background: rgba(26, 20, 34, .62) !important;
+  border: 1px solid rgba(192, 123, 226, .34) !important;
+  border-radius: 11px !important;
+  padding: 10px 12px !important;
+}
+
+body .site-footer .footer-ring-badge {
+  display: inline-block !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+}
+
+body .site-footer .footer-ring-badge img {
+  display: block;
+  width: 88px !important;
+  height: 31px !important;
+  object-fit: contain;
+  margin: 0 auto !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+body .site-footer .footer-ring-controls a[aria-disabled="true"] {
+  opacity: .4;
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Match the width of the other webring cards */
+
+@media (min-width: 601px) {
+
+  body .site-footer .footer-webring-row > .footer-ring-indienodes {
+    flex-basis: 180px !important;
+  }
+
+}
 
 
 
