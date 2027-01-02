@@ -702,6 +702,74 @@ if (footerTarget) {
     }
 
 
+/* ======================================
+   WEBRING FINISHING TOUCHES
+   ====================================== */
+
+/* Slightly larger webring titles */
+
+body .site-footer .footer-ring-card .footer-ring-title,
+body .site-footer .footer-ring-card .footer-ring-title a {
+  font-size: .85rem !important;
+}
+
+
+/* Consistent navigation button styling */
+
+body .site-footer .footer-ring-controls a,
+body .site-footer #webcomicwebring a:not(:has(img)) {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  min-height: 30px;
+  padding: 4px 8px !important;
+
+  background: rgba(0, 0, 0, .28) !important;
+  border: 1px solid rgba(195, 186, 213, .16) !important;
+  border-radius: 5px !important;
+
+  font-size: .76rem !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body .site-footer #webcomicwebring a:not(:has(img)):hover {
+  background: rgba(192, 123, 226, .11) !important;
+  border-color: rgba(192, 123, 226, .5) !important;
+}
+
+
+/* IndieNodes — remove duplicate outer panel */
+
+body .site-footer .footer-webring-row > .footer-ring-indienodes {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+body .site-footer .footer-ring-indienodes indienode-widget {
+  width: 100%;
+  max-width: 100%;
+  margin: auto;
+
+  --indienode-accent: #C07BE2;
+  --indienode-font-family: "Open Sans", sans-serif;
+}
+
+
+/* Keep footer content clear of floating Ko-fi */
+
+@media (min-width: 601px) {
+
+  body .writeFooter {
+    padding-bottom: 90px !important;
+  }
+
+}
+
+
     /* Reduced motion */
 
     @media (prefers-reduced-motion: reduce) {
