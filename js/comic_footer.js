@@ -675,77 +675,6 @@ if (footerTarget) {
     }
 
 
-  /* ========================================
-     INDIE NODES — CUSTOM NAVIGATION
-     ======================================== */
-
-  async function n21LoadIndieNodes() {
-
-    const prevLink = document.getElementById("indienodes-prev");
-    const nextLink = document.getElementById("indienodes-next");
-
-    if (!prevLink || !nextLink) return;
-
-    try {
-
-      const response = await fetch(
-        "https://ring.indienodes.us/ring.json",
-        { credentials: "omit" }
-      );
-
-      if (!response.ok) {
-        throw new Error("Unable to load IndieNodes");
-      }
-
-      const data = await response.json();
-      const siteId = "comic-grape-ape";
-
-      function validURL(url) {
-        try {
-          return new URL(url).protocol === "https:";
-        } catch {
-          return false;
-        }
-      }
-
-      const members = data.entries.filter(member =>
-        !member._placeholder &&
-        validURL(member.source_url) &&
-        (!member.explicit || member.id === siteId)
-      );
-
-      const index = members.findIndex(
-        member => member.id === siteId
-      );
-
-      if (index === -1 || members.length < 2) return;
-
-      const previous =
-        members[(index - 1 + members.length) % members.length];
-
-      const next =
-        members[(index + 1) % members.length];
-
-      prevLink.href = previous.source_url;
-      nextLink.href = next.source_url;
-
-      prevLink.removeAttribute("aria-disabled");
-      nextLink.removeAttribute("aria-disabled");
-
-      prevLink.title = previous.creator;
-      nextLink.title = next.creator;
-
-    } catch (error) {
-
-      console.warn("IndieNodes navigation:", error);
-
-    }
-
-  }
-
-  n21LoadIndieNodes();
-
-
     /* ======================================
        MOBILE
        ====================================== */
@@ -823,34 +752,49 @@ body .site-footer #webcomicwebring a:not(:has(img)):hover {
 }
 
 
-/* IndieNodes — remove duplicate outer panel */
+/* IndieNodes badge shares the exact same .footer-ring-card style. */
 
-body .site-footer .footer-webring-row > .footer-ring-indienodes {
-  background: transparent !important;
-  border-color: transparent !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-}
+    body .site-footer .footer-ring-badge {
+      display: inline-block !important;
+      background: transparent !important;
+      border: 0 !important;
+      padding: 0 !important;
+    }
 
-body .site-footer .footer-ring-indienodes indienode-widget {
-  width: 100%;
-  max-width: 100%;
-  margin: auto;
+    body .site-footer .footer-ring-badge img {
+      display: block;
+      width: 88px !important;
+      height: 31px !important;
+      object-fit: contain;
+      margin: 0 auto !important;
+      border: 0 !important;
+      box-shadow: none !important;
+    }
 
-  --indienode-accent: #C07BE2;
-  --indienode-font-family: "Open Sans", sans-serif;
-}
+    body .site-footer .footer-ring-controls a[aria-disabled="true"] {
+      opacity: .4;
+      cursor: default;
+      pointer-events: none;
+    }
 
+    @media (min-width: 601px) {
+      body .site-footer .footer-webring-row {
+        padding-left: 125px !important;
+        padding-right: 75px !important;
+        gap: 10px !important;
+      }
 
-/* Keep footer content clear of floating Ko-fi */
+      body .site-footer .footer-webring-row > .footer-ring-card {
+        flex: 1 1 180px !important;
+        max-width: 260px !important;
+      }
+    }
 
-@media (min-width: 601px) {
-
-  body .writeFooter {
-    padding-bottom: 90px !important;
-  }
-
-}
+    @media (max-width: 600px) {
+      body .writeFooter footer.site-footer {
+        padding-bottom: 80px !important;
+      }
+    }
 
 
     /* Reduced motion */
@@ -875,21 +819,74 @@ body .site-footer .footer-ring-indienodes indienode-widget {
 
 
   /* ========================================
-     LOAD INDIENODES WIDGET
+     INDIE NODES — CUSTOM NAVIGATION
      ======================================== */
 
-  const indieNodesSrc = "https://app.indienodes.us/embed.v1.js";
+  async function n21LoadIndieNodes() {
 
-  if (!document.querySelector('script[src="' + indieNodesSrc + '"]')) {
+    const prevLink = document.getElementById("indienodes-prev");
+    const nextLink = document.getElementById("indienodes-next");
 
-    const indieNodesScript = document.createElement("script");
+    if (!prevLink || !nextLink) return;
 
-    indieNodesScript.type = "module";
-    indieNodesScript.src = indieNodesSrc;
+    try {
 
-    document.head.appendChild(indieNodesScript);
+      const response = await fetch(
+        "https://ring.indienodes.us/ring.json",
+        { credentials: "omit" }
+      );
+
+      if (!response.ok) {
+        throw new Error("Unable to load IndieNodes");
+      }
+
+      const data = await response.json();
+      const siteId = "comic-grape-ape";
+
+      function validURL(url) {
+        try {
+          return new URL(url).protocol === "https:";
+        } catch {
+          return false;
+        }
+      }
+
+      const members = data.entries.filter(member =>
+        !member._placeholder &&
+        validURL(member.source_url) &&
+        (!member.explicit || member.id === siteId)
+      );
+
+      const index = members.findIndex(
+        member => member.id === siteId
+      );
+
+      if (index === -1 || members.length < 2) return;
+
+      const previous =
+        members[(index - 1 + members.length) % members.length];
+
+      const next =
+        members[(index + 1) % members.length];
+
+      prevLink.href = previous.source_url;
+      nextLink.href = next.source_url;
+
+      prevLink.removeAttribute("aria-disabled");
+      nextLink.removeAttribute("aria-disabled");
+
+      prevLink.title = previous.creator;
+      nextLink.title = next.creator;
+
+    } catch (error) {
+
+      console.warn("IndieNodes navigation:", error);
+
+    }
 
   }
+
+  n21LoadIndieNodes();
 
 
   /* ========================================
