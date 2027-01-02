@@ -114,7 +114,7 @@ if (footerTarget) {
     <div class="footer-lower">
 
       <p class="footer-copyright">
-        Copyright 2027 April Ferrero
+      ©️ 2027 April Ferrero
       </p>
 
       <p class="footer-powered">
