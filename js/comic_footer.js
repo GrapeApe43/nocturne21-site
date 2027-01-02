@@ -131,6 +131,15 @@ if (footerTarget) {
 
     </div>
 
+<div id="oc-webring-widget">
+    <div id="oc-webring-title"><a href="https://tofutush.github.io/oc-webring">OC Webring</a></div>
+    <div id="oc-webring-controls">
+        <a href="https://tofutush.github.io/oc-webring/prev/?site=YOUR_SITE_NAME">Previous</a>
+        <a href="https://tofutush.github.io/oc-webring/rand/?site=YOUR_SITE_NAME">Random</a>
+        <a href="https://tofutush.github.io/oc-webring/next/?site=YOUR_SITE_NAME">Next</a>
+    </div>
+</div>
+
 
     <!-- Existing Webcomic Ring moves here -->
 
